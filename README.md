@@ -1,6 +1,9 @@
 # coderless.ai-website
 
-Cloudflare Pages でホスティングするためのリポジトリです（現状はビルド不要の静的サイト）。
+Cloudflare Pages でホスティングするためのリポジトリです。
+
+- 現状: **Astro（Static）**
+- デプロイ: Cloudflare Pages（GitHub連携）
 
 ## Cloudflare Pages と接続（GitHub連携）
 
@@ -11,10 +14,10 @@ Cloudflare Pages でホスティングするためのリポジトリです（現
 - リポジトリ: `coderless-inc/coderless.ai-website`
 - Production branch: **`main`**
 
-### 2) ビルド設定（静的サイト）
-- Framework preset: **None**
-- Build command: **（空）**
-- Build output directory: **`.`**
+### 2) ビルド設定（Astro）
+- Framework preset: **Astro**（または None でも可）
+- Build command: **`npm run build`**
+- Build output directory: **`dist`**
 
 これで `main` への push をトリガーに Cloudflare Pages が自動デプロイします。
 
