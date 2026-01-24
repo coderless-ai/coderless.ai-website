@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#44C8FF" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#4A4AFF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#0B0B10" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="#141824"/>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <g filter="url(#blur)" opacity="0.9">
+    <circle cx="240" cy="150" r="160" fill="#44C8FF" fill-opacity="0.22"/>
+    <circle cx="560" cy="310" r="190" fill="#4A4AFF" fill-opacity="0.18"/>
+  </g>
+  <g opacity="0.35" fill="none" stroke="#FFFFFF" stroke-opacity="0.25">
+    <path d="M80 320 C180 220, 260 220, 360 320 S 540 420, 720 300"/>
+    <path d="M120 120 L680 120"/>
+    <path d="M120 180 L560 180"/>
+  </g>
+</svg>
+

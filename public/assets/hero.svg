@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#44C8FF" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#4A4AFF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0B0B10" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="25%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#44C8FF" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#44C8FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="75%" cy="65%" r="60%">
+      <stop offset="0%" stop-color="#4A4AFF" stop-opacity="0.30"/>
+      <stop offset="75%" stop-color="#4A4AFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0B0B10"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <g filter="url(#softBlur)">
+    <circle cx="360" cy="260" r="320" fill="url(#glow1)"/>
+    <circle cx="1220" cy="640" r="380" fill="url(#glow2)"/>
+  </g>
+
+  <!-- subtle grid -->
+  <g opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.25">
+    <path d="M0 150 H1600"/>
+    <path d="M0 300 H1600"/>
+    <path d="M0 450 H1600"/>
+    <path d="M0 600 H1600"/>
+    <path d="M0 750 H1600"/>
+    <path d="M200 0 V900"/>
+    <path d="M400 0 V900"/>
+    <path d="M600 0 V900"/>
+    <path d="M800 0 V900"/>
+    <path d="M1000 0 V900"/>
+    <path d="M1200 0 V900"/>
+    <path d="M1400 0 V900"/>
+  </g>
+</svg>
+
