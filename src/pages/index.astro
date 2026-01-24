@@ -6,12 +6,25 @@ const target = "https://www.coderless.co.jp/";
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta http-equiv="refresh" content={`0;url=${target}`} />
-    <title>Redirecting…</title>
+    <title>Coderless</title>
     <link rel="canonical" href={target} />
   </head>
   <body>
-    <a href={target}>redirect to coderless.co.jp</a>
+    <main style="max-width: 720px; margin: 64px auto; padding: 0 16px; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.6;">
+      <h1 style="font-size: 24px; margin: 0 0 12px;">Coderless</h1>
+      <p style="margin: 0 0 20px;">
+        公式サイトへ移動するには、下のリンクをクリックしてください。
+      </p>
+      <a
+        href={target}
+        style="display: inline-block; padding: 12px 16px; border-radius: 10px; background: #111827; color: #fff; text-decoration: none;"
+      >
+        coderless.co.jp を開く
+      </a>
+      <p style="margin: 16px 0 0; font-size: 14px; color: #6b7280;">
+        リンク先: <span style="word-break: break-all;">{target}</span>
+      </p>
+    </main>
   </body>
 </html>
 
